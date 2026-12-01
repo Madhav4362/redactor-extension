@@ -36,11 +36,6 @@ npm run check
 npm test
 ```
 
-## Deploy Landing Page on Vercel
-1. Import this repository in [Vercel](https://vercel.com/new).
-2. Set **Root Directory** to `website`.
-3. Click **Deploy** (zero build step needed; `website/index.html` is served directly).
-
 ## Project Structure
 ```text
 ├── build.mjs            # esbuild + Tailwind + asset/model bundler
