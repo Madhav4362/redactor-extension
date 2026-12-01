@@ -2,6 +2,18 @@
 
 On-device Chrome/Brave MV3 extension for detecting and redacting PII in text and images (WebGPU / WASM) with zero cloud calls.
 
+## Preview
+
+### Extension Popup
+
+| Home | Text Scanner | Image Sanitizer |
+| :---: | :---: | :---: |
+| ![Redactor Home](docs/screenshots/home.png) | ![Redactor Text Scanner](docs/screenshots/text.png) | ![Redactor Image Sanitizer](docs/screenshots/images.png) |
+
+### Landing Page (`website/`)
+
+![Redactor Landing Page](docs/screenshots/website.png)
+
 ## Features
 - **Text Scanner**: Local regex + checksum validation (credit cards, Aadhaar, PAN, emails, phones, API keys, etc.) and on-device NER.
 - **Image Sanitizer**:
