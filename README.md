@@ -57,3 +57,8 @@ npm test
 │   └── vendor/          # Bundled deterministic PII detector
 └── tests/               # Unit tests & MV3 build verification
 ```
+
+## Contributors
+- [@Madhav4362](https://github.com/Madhav4362)
+- [@ajay06pratap-alt](https://github.com/ajay06pratap-alt)
+- [@shrestha07082006-hue](https://github.com/shrestha07082006-hue)
