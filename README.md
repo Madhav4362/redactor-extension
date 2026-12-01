@@ -12,7 +12,7 @@ On-device Chrome/Brave MV3 extension for detecting and redacting PII in text and
 
 ### Landing Page (`website/`)
 
-![Redactor Landing Page](docs/screenshots/website-preview.png)
+![Redactor Landing Page](docs/screenshots/landing-hero.png)
 
 ## Features
 - **Text Scanner**: Local regex + checksum validation (credit cards, Aadhaar, PAN, emails, phones, API keys, etc.) and on-device NER.
